@@ -118,7 +118,69 @@
     syncThemeBtn();
   }
 
-  
+  var reader = document.getElementById("reader");
+  var docLinks = Array.prototype.slice.call(document.querySelectorAll("a[data-doc]"));
+  if (reader && docLinks.length && typeof reader.showModal === "function") {
+    var readerTitle = reader.querySelector(".reader-title");
+    var readerMeta = reader.querySelector(".reader-meta");
+    var readerPdf = reader.querySelector(".reader-pdf");
+    var readerPages = reader.querySelector(".reader-pages");
+    var readerClose = reader.querySelector(".reader-close");
+    var readerOpener = null;
+
+    var openDoc = function (link) {
+      var total = parseInt(link.getAttribute("data-pages"), 10) || 1;
+      var pattern = link.getAttribute("data-doc");
+      var title = link.textContent;
+      var card = link.closest ? link.closest(".doc") : null;
+      var info = card ? card.querySelector(".doc-meta") : null;
+      readerTitle.textContent = title;
+      readerMeta.textContent = info ? info.textContent : total + " pages";
+      readerPdf.href = link.getAttribute("href");
+      readerPages.textContent = "";
+      for (var i = 1; i <= total; i++) {
+        var page = document.createElement("figure");
+        page.className = "reader-page";
+        var pic = document.createElement("img");
+        pic.width = parseInt(link.getAttribute("data-w"), 10);
+        pic.height = parseInt(link.getAttribute("data-h"), 10);
+        pic.alt = title + ", page " + i + " of " + total;
+        pic.decoding = "async";
+        if (i > 2) pic.loading = "lazy";
+        pic.src = pattern.replace("{n}", i);
+        var label = document.createElement("figcaption");
+        label.setAttribute("aria-hidden", "true");
+        label.textContent = "Page " + i + " of " + total;
+        page.appendChild(pic);
+        page.appendChild(label);
+        readerPages.appendChild(page);
+      }
+      readerOpener = link;
+      reader.showModal();
+      reader.scrollTop = 0;
+      readerPages.focus({ preventScroll: true });
+    };
+
+    docLinks.forEach(function (link) {
+      link.setAttribute("aria-haspopup", "dialog");
+      link.addEventListener("click", function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+        e.preventDefault();
+        openDoc(link);
+      });
+    });
+    readerClose.addEventListener("click", function () { reader.close(); });
+    reader.addEventListener("click", function (e) {
+      if (e.target === reader || e.target === readerPages) reader.close();
+    });
+    reader.addEventListener("close", function () {
+      if (reader.open) return;
+      readerPages.textContent = "";
+      if (readerOpener) readerOpener.focus();
+    });
+  }
+
+
   var dialog = document.getElementById("lightbox");
   var links = Array.prototype.slice.call(document.querySelectorAll("a[data-gallery]"));
   if (!dialog || !links.length || typeof dialog.showModal !== "function") return;

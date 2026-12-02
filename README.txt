@@ -15,10 +15,10 @@ FILES
   output-tech-entrepreneurship.html Seminar 5  AI and Entrepreneurial Mind
   output-resilient-futures-2026.html Seminar 6 Resilient Futures 2026 (conference and poster)
   css/style.css                     All colours, fonts and layout
-  js/main.js                        Menu button, List of Outputs dropdown, light/dark mode, image viewer
+  js/main.js                        Menu button, List of Outputs dropdown, light/dark mode, image viewer, document reader
   images/                           Web-sized copies of your screenshots and certificates
   certificates/                     Your PDF certificates
-  documents/                        Resilient Futures 2026 conference programme (PDF)
+  documents/                        Conference programme and Future-Ready IT planning documents (PDF)
 
 EDITING
   Search the .html files for "EDIT ME" to find every spot to fill in.
