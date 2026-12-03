@@ -122,6 +122,15 @@
     syncThemeBtn();
   }
 
+  var toTop = document.querySelector(".to-top");
+  if (toTop) {
+    var syncToTop = function () {
+      toTop.classList.toggle("is-visible", window.scrollY > window.innerHeight * 0.75);
+    };
+    window.addEventListener("scroll", syncToTop, { passive: true });
+    syncToTop();
+  }
+
   var reader = document.getElementById("reader");
   var docLinks = Array.prototype.slice.call(document.querySelectorAll("a[data-doc]"));
   if (reader && docLinks.length && typeof reader.showModal === "function") {
