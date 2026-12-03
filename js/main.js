@@ -10,6 +10,8 @@
     bar.classList.toggle("is-open", open);
     menuBtn.setAttribute("aria-expanded", String(open));
     menuBtn.querySelector(".menu-btn-text").textContent = open ? "Close" : "Menu";
+    var menuTip = menuBtn.querySelector(".tip");
+    if (menuTip) menuTip.textContent = open ? "Close menu" : "Open menu";
   }
 
   if (bar && menuBtn) {
@@ -98,8 +100,10 @@
   var themeColors = document.querySelectorAll('meta[name="theme-color"]');
   var syncThemeBtn = function () {
     var dark = currentTheme() === "dark";
-    themeBtn.setAttribute("aria-pressed", String(dark));
-    themeBtn.title = dark ? "Switch to light mode" : "Switch to dark mode";
+    var themeLabel = dark ? "Switch to light mode" : "Switch to dark mode";
+    themeBtn.setAttribute("aria-label", themeLabel);
+    var themeTip = themeBtn.querySelector(".tip");
+    if (themeTip) themeTip.textContent = themeLabel;
     
     for (var i = 0; i < themeColors.length; i++) {
       themeColors[i].setAttribute("content", dark ? "#0f1216" : "#ffffff");

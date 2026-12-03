@@ -11,8 +11,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2710%27%20fill%3D%27%23E3AA16%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2742%27%20font-family%3D%27Arial%2C%20sans-serif%27%20font-size%3D%2727%27%20font-weight%3D%27800%27%20text-anchor%3D%27middle%27%20fill%3D%27%231A2028%27%3EBT%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="css/style.css?v=10">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap">
+<link rel="stylesheet" href="css/style.css?v=11">
 <script>(function(){var d=document.documentElement;d.classList.add("js");try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);}catch(e){}})();</script>
 </head>
 <body>
@@ -24,7 +24,7 @@
       <span class="brand-mark" aria-hidden="true">BT</span>
       <span><span class="brand-name">Brian Al P. Tenorio</span><span class="brand-sub">SA1 seminar portfolio</span></span>
     </a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span class="menu-btn-text">Menu</span></button>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span class="menu-btn-text">Menu</span><span class="tip" aria-hidden="true">Open menu</span></button>
     <nav class="nav" id="site-nav" aria-label="Main">
       <ul class="nav-list">
         <li><a href="index.html">Home</a></li>
@@ -32,7 +32,7 @@
         <li><a href="about-me.html">About me</a></li>
         <li class="has-sub">
           <a href="list-of-outputs.html" class="is-section">List of Outputs</a>
-          <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="outputs-menu" title="Show all outputs"><span class="visually-hidden">Show all outputs</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="outputs-menu"><span class="visually-hidden">Show all outputs</span><span class="tip" aria-hidden="true">Show all outputs</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
           <ul class="nav-sub" id="outputs-menu">
             <li><a href="output-emerging-trends.html"><span class="led on" aria-hidden="true"></span><span>Emerging Trends and Innovations in IT<span class="visually-hidden"> (complete)</span></span></a></li>
             <li><a href="output-cyber-security.html"><span class="led on" aria-hidden="true"></span><span>Cyber Security and Ethical Issues<span class="visually-hidden"> (complete)</span></span></a></li>
@@ -44,7 +44,7 @@
         </li>
       </ul>
     </nav>
-    <button class="theme-btn" type="button" aria-pressed="false" title="Switch to dark mode"><span class="visually-hidden">Dark mode</span><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.7 6.7 0 0 0 10.7 10.7z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg></button>
+    <button class="theme-btn" type="button" aria-label="Switch to dark mode"><span class="tip tip-end" aria-hidden="true">Switch to dark mode</span><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.7 6.7 0 0 0 10.7 10.7z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg></button>
   </div>
 </header>
 
@@ -166,13 +166,13 @@
 <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
   <div class="lb-stage"><img class="lb-img" alt=""></div>
   <div class="lb-bar">
-    <button class="lb-btn lb-prev" type="button" aria-label="Previous image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Show previous image"><span class="tip tip-up" aria-hidden="true">Show previous image</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
     <span class="lb-count" aria-live="polite"></span>
-    <button class="lb-btn lb-next" type="button" aria-label="Next image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+    <button class="lb-btn lb-next" type="button" aria-label="Show next image"><span class="tip tip-up" aria-hidden="true">Show next image</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
     <p class="lb-caption"></p>
   </div>
-  <button class="lb-btn lb-close" type="button" aria-label="Close image viewer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="lb-btn lb-close" type="button" aria-label="Close image viewer"><span class="tip tip-end" aria-hidden="true">Close image viewer</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 </dialog>
-<script src="js/main.js?v=10" defer></script>
+<script src="js/main.js?v=11" defer></script>
 </body>
 </html>
